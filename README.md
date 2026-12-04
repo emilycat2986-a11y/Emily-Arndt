@@ -72,6 +72,6 @@ I'm interested in connecting with technical writers, documentation teams, and em
 
 [View My LinkedIn Profile](https://www.linkedin.com/public-profile/settings/?trk=d_flagship3_profile_self_view_public_profile&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BcnD6rArdSRWn8Y%2FUZRWuMg%3D%3D)
 - **Portfolio:** 
-- **Email:** emilycat2986@gmail.com
+- [Link to my email](mailto:emilycat2986@gmail.com)
 
 Thanks for visiting my profile!
